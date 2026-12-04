@@ -1,12 +1,8 @@
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:22D3EE&height=220&section=header&text=Ravi&fontSize=56&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=Software+engineer&descSize=18&descAlignY=56" alt="Ravi banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:22D3EE&height=220&section=header&text=Ravi&fontSize=56&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=Software+Engineer&descSize=18&descAlignY=56" alt="Ravi banner" width="100%" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=850&lines=Developing%20scalable%20and%20reliable%20software%20solutions;Passionate%20about%20clean%20code%20and%20software%20architecture;Committed%20to%20continuous%20learning%20and%20technical%20excellence" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Ravi8855.Ravi8855&left_color=161B22&right_color=8B5CF6&left_text=Profile%20Views" alt="Profile views" />
 </p>
 
 <h2 align="center">🧑‍💻 About Me</h2>
@@ -138,7 +134,15 @@
 <h2 align="center">📈 Contribution Activity</h2>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ravi8855&bg_color=0D1117&color=8B5CF6&line=22D3EE&point=FFFFFF&area=true&area_color=8B5CF6&hide_border=true&custom_title=GitHub%20Contribution%20Graph" alt="GitHub Contribution Graph" />
+  <a href="https://github.com/Ravi8855">
+    <img width="100%" src="https://ghchart.rshah.org/8B5CF6/Ravi8855" alt="GitHub Contribution Calendar" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Ravi8855?tab=overview">
+    <img src="https://img.shields.io/badge/View%20Full%20Contribution%20Activity-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="View Contribution Activity" />
+  </a>
 </p>
 
 <h2 align="center">🌐 Connect with me</h2>
