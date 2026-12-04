@@ -2,11 +2,11 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:22D3EE&height=220&section=header&text=Ravi&fontSize=56&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=Software+engineer&descSize=18&descAlignY=56" alt="Ravi banner" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Developing%20scalable%20and%20reliable%20software%20solutions;Passionate%20about%20clean%20code%20and%20software%20architecture;Committed%20to%20continuous%20learning%20and%20technical%20excellence" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=850&lines=Developing%20scalable%20and%20reliable%20software%20solutions;Passionate%20about%20clean%20code%20and%20software%20architecture;Committed%20to%20continuous%20learning%20and%20technical%20excellence" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Ravi8855&label=PROFILE+VIEWS&color=8B5CF6&style=flat-square" alt="Profile views" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=Ravi8855.Ravi8855&left_color=161B22&right_color=8B5CF6&left_text=Profile%20Views" alt="Profile views" />
 </p>
 
 <h2 align="center">🧑‍💻 About Me</h2>
@@ -59,6 +59,7 @@
       <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" hspace="3" vspace="3" />
     </td>
   </tr>
+
   <tr>
     <td><b>Frontend</b></td>
     <td>
@@ -67,6 +68,7 @@
       <img src="https://img.shields.io/badge/Bootstrap-8511FA?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" hspace="3" vspace="3" />
     </td>
   </tr>
+
   <tr>
     <td><b>Backend</b></td>
     <td>
@@ -76,6 +78,7 @@
       <img src="https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" hspace="3" vspace="3" />
     </td>
   </tr>
+
   <tr>
     <td><b>Mobile</b></td>
     <td>
@@ -84,6 +87,7 @@
       <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" hspace="3" vspace="3" />
     </td>
   </tr>
+
   <tr>
     <td><b>Databases</b></td>
     <td>
@@ -91,6 +95,7 @@
       <img src="https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" hspace="3" vspace="3" />
     </td>
   </tr>
+
   <tr>
     <td><b>Cloud &amp; DevOps</b></td>
     <td>
@@ -99,12 +104,14 @@
       <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" hspace="3" vspace="3" />
     </td>
   </tr>
+
   <tr>
     <td><b>Data &amp; ML</b></td>
     <td>
       <img src="https://img.shields.io/badge/Jupyter-FA0F00?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" hspace="3" vspace="3" />
     </td>
   </tr>
+
   <tr>
     <td><b>Tools</b></td>
     <td>
@@ -120,25 +127,25 @@
 <h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
-  <a href="http://localhost:3000/terminal" target="_blank">
-    <img src="http://localhost:3000/api/neofetch?user=Ravi8855&theme=tokyonight&border=false" alt="Ravi's terminal card" />
-  </a>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ravi8855&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&title_color=8B5CF6&icon_color=22D3EE&text_color=C9D1D9&bg_color=0D1117" alt="GitHub Statistics" />
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ravi8855&layout=compact&theme=tokyonight&hide_border=true&title_color=8B5CF6&text_color=C9D1D9&bg_color=0D1117&langs_count=8" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="http://localhost:3000/api/stats?user=Ravi8855&theme=tokyonight&border=false" alt="Ravi's GitHub stats" height="165" />
-  <img src="http://localhost:3000/api/top-langs?user=Ravi8855&theme=tokyonight&border=false" alt="Top languages" height="165" />
+  <img width="75%" src="https://streak-stats.demolab.com/?user=Ravi8855&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=22D3EE&currStreakLabel=8B5CF6&sideLabels=22D3EE&dates=94A3B8" alt="GitHub Contribution Streak" />
 </p>
 
+<h2 align="center">📈 Contribution Activity</h2>
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Ravi8855&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ravi8855&bg_color=0D1117&color=8B5CF6&line=22D3EE&point=FFFFFF&area=true&area_color=8B5CF6&hide_border=true&custom_title=GitHub%20Contribution%20Graph" alt="GitHub Contribution Graph" />
 </p>
 
 <h2 align="center">🌐 Connect with me</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ravi-s-b7b86135a" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn" hspace="3" vspace="3" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" hspace="3" vspace="3" />
   </a>
   <a href="https://github.com/Ravi8855" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" hspace="3" vspace="3" />
