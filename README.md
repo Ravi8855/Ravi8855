@@ -1,55 +1,30 @@
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0891B2&height=210&section=header&text=Ravi&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer&descAlignY=60&descSize=20" alt="Ravi — Software Developer" /><a href="https://github.com/Ravi8855">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Software+Developer;Java+%26+Python;React+%7C+TypeScript+%7C+JavaScript;Building+Reliable+Web+Applications" alt="Software developer | Java, Python and React" />
+</a>
+
+
+</div>👨‍💻 About Me
+I'm a software developer focused on building fast, reliable applications — from backend APIs to responsive frontend experiences. I enjoy solving problems, writing maintainable code, and turning ideas into practical software.
+- Backend & Core: Java and Python
+- Frontend: React, TypeScript and JavaScript
+- UI Development: Tailwind CSS, HTML5 and CSS3
+- Interests: Full-stack development, API development and problem-solving
+- Collaboration: Open to working on meaningful software projects
+🛠️ Technical Skills
+<div align="center">Programming Languages
+<img src="https://skillicons.dev/icons?i=java,python,ts,js&theme=dark" alt="Java, Python, TypeScript, JavaScript" />
+Frontend & Styling
+<img src="https://skillicons.dev/icons?i=react,tailwind,html,css&theme=dark" alt="React, Tailwind CSS, HTML, CSS" /></div>🚀 Projects
+Explore my repositories to see my development work, experiments and learning journey.
+
+<!-- Add your best 2–3 projects here, with repository links, descriptions and technology stacks. -->📊 GitHub Analytics
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2e3c64,100:38bdf8&height=180&section=header&text=Ravi&fontSize=55&fontColor=ffffff&fontAlignY=35&desc=Software%20Developer%20-%20Full-Stack%20%26%20UI&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
-
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&height=45&lines=Software+Developer;Building+Scalable+Backends+with+Java+%26+Python;Crafting+Modern+UIs+with+React%2C+TypeScript+%26+Tailwind" alt="Typing SVG" />
-  </a>
-
-  <p>
-    <a href="https://www.linkedin.com/in/ravi-s-b7b86135a">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" />
-    </a>
-    <a href="https://wa.me/918855025560">
-      <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-    </a>
-    <img src="https://komarev.com/ghpvc/?username=Ravi8855&label=PROFILE%20VIEWS&color=38BDF8&style=for-the-badge" alt="Profile Views" />
-  </p>
-</div>
-
----
-
-### ⚡ About Me
-
-- 💻 **Software Developer** focused on building fast, reliable applications from backend APIs to responsive frontends
-- 🧠 **Backend & Core:** Java & Python
-- 🎨 **Frontend & Styling:** React, TypeScript, JavaScript, Tailwind CSS, HTML5 & CSS3
-- 🤝 Open to collaborating on full-stack web apps and interesting software projects
-
----
-
-### 🛠️ Tech Stack
-
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Ravi8855&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&icon_color=22D3EE" alt="GitHub statistics" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ravi8855&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9" alt="Most used languages" />
+  <br />
+  <img width="75%" src="https://streak-stats.demolab.com?user=Ravi8855&theme=github-dark-blue&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" alt="GitHub contribution streak" />
+</div>🤝 Let's Connect
+I'm open to collaborating on full-stack applications and interesting software projects. Feel free to connect with me on LinkedIn.
 <div align="center">
-
-[![My Tech Stack](https://skillicons.dev/icons?i=java,py,ts,js,react,tailwind,html,css)](https://skillicons.dev)
-
-</div>
-
----
-
-### 📊 GitHub Analytics
-
-<p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Ravi8855&show_icons=true&theme=tokyonight&hide_border=true" alt="Ravi's GitHub Stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ravi8855&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ravi8855&theme=tokyo-night&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ravi8855&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2e3c64,100:38bdf8&height=100&section=footer" width="100%" />
+Build. Learn. Improve. Repeat.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0891B2&height=110&section=footer" alt="" /></div>
