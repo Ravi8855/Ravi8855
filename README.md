@@ -131,20 +131,6 @@
   <img width="75%" src="https://streak-stats.demolab.com/?user=Ravi8855&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=22D3EE&currStreakLabel=8B5CF6&sideLabels=22D3EE&dates=94A3B8" alt="GitHub Contribution Streak" />
 </p>
 
-<h2 align="center">📈 Contribution Activity</h2>
-
-<p align="center">
-  <a href="https://github.com/Ravi8855">
-    <img width="100%" src="https://ghchart.rshah.org/8B5CF6/Ravi8855" alt="GitHub Contribution Calendar" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Ravi8855?tab=overview">
-    <img src="https://img.shields.io/badge/View%20Full%20Contribution%20Activity-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="View Contribution Activity" />
-  </a>
-</p>
-
 <h2 align="center">🌐 Connect with me</h2>
 
 <p align="center">
