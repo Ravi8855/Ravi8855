@@ -1,7 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:22D3EE&height=220&section=header&text=Ravi&fontSize=56&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn" alt="Ravi banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:22D3EE&height=220&section=header&text=Ravi&fontSize=56&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=Software+engineer&descSize=18&descAlignY=56" alt="Ravi banner" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Building%20things%20for%20the%20web;Open%20source%20enthusiast;Always%20learning" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Developing%20scalable%20and%20reliable%20software%20solutions;Passionate%20about%20clean%20code%20and%20software%20architecture;Committed%20to%20continuous%20learning%20and%20technical%20excellence" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -10,26 +10,20 @@
 
 <h2 align="center">🧑‍💻 About Me</h2>
 
-```ts
-const ravi = {
-  pronouns: "he/him",
-  role: "Software Engineer",
-  location: "Pune Maharashtra",
-  currentFocus: "Pune",
-  learning: "Working",
-  askMeAbout: "Java , python developer",
-  reachMe: "ravichalmar@gmail.com",
-  stack: ["JavaScript", "Jupyter", "Git", "GitHub", "TypeScript", "Python"],
-};
+```python
+class Ravi:
+    pronouns = "he/him"
+    role = "Software Engineer"
+    location = "Pune Maharashtra"
+    current_focus = "Pune"
+    learning = "Working"
+    ask_me_about = "Java , python developer"
+    reach_me = "ravichalmar@gmail.com"
+    stack = ["JavaScript", "Jupyter", "Git", "GitHub", "TypeScript", "Python"]
+
+    def say_hi(self):
+        print("Thanks for stopping by! 👋")
 ```
-
-<h2 align="center">🌐 Connect with me</h2>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/ravi-s-b7b86135a" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn" hspace="3" vspace="3" /></a>
-  <a href="https://github.com/Ravi8855" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" hspace="3" vspace="3" /></a>
-  <a href="mailto:ravichalmar@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" hspace="3" vspace="3" /></a>
-</p>
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
@@ -59,6 +53,9 @@ const ravi = {
     <td><b>Backend</b></td>
     <td>
       <img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=61DAFB" alt="Express.js" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" hspace="3" vspace="3" />
     </td>
   </tr>
   <tr>
@@ -66,6 +63,7 @@ const ravi = {
     <td>
       <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" hspace="3" vspace="3" />
       <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" hspace="3" vspace="3" />
     </td>
   </tr>
   <tr>
@@ -104,16 +102,24 @@ const ravi = {
 <h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
-  <a href="http://localhost:3000/terminal" target="_blank"><img src="http://localhost:3000/api/neofetch?user=Ravi8855&theme=merko&border=false" alt="Ravi's terminal card" /></a>
+  <a href="http://localhost:3000/terminal" target="_blank"><img src="http://localhost:3000/api/neofetch?user=Ravi8855&theme=tokyonight&border=false" alt="Ravi's terminal card" /></a>
 </p>
 
 <p align="center">
-  <img src="http://localhost:3000/api/stats?user=Ravi8855&theme=merko&border=false" alt="Ravi's GitHub stats" height="165" />
-  <img src="http://localhost:3000/api/top-langs?user=Ravi8855&theme=merko&border=false" alt="Top languages" height="165" />
+  <img src="http://localhost:3000/api/stats?user=Ravi8855&theme=tokyonight&border=false" alt="Ravi's GitHub stats" height="165" />
+  <img src="http://localhost:3000/api/top-langs?user=Ravi8855&theme=tokyonight&border=false" alt="Top languages" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Ravi8855&theme=merko&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=Ravi8855&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<h2 align="center">🌐 Connect with me</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ravi-s-b7b86135a" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn" hspace="3" vspace="3" /></a>
+  <a href="https://github.com/Ravi8855" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" hspace="3" vspace="3" /></a>
+  <a href="mailto:ravichalmar@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" hspace="3" vspace="3" /></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:22D3EE&height=120&section=footer" alt="Footer" width="100%" />
